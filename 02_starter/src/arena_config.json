@@ -1,0 +1,69 @@
+{
+  "arena": {
+    "halfWidth": 18,
+    "halfDepth": 12,
+    "pillars": [
+      { "id": "nw", "x": -7.5, "z": -4.5, "halfSize": 1.35 },
+      { "id": "ne", "x": 7.5, "z": -4.5, "halfSize": 1.35 },
+      { "id": "sw", "x": -7.5, "z": 4.5, "halfSize": 1.35 },
+      { "id": "se", "x": 7.5, "z": 4.5, "halfSize": 1.35 }
+    ]
+  },
+  "player": {
+    "radius": 0.72,
+    "maxHp": 100,
+    "maxShields": 3,
+    "initialShields": 1,
+    "speed": 10.5,
+    "dashSpeed": 28.0,
+    "dashDuration": 0.22,
+    "dashCooldown": 1.8,
+    "fireRate": 8.5,
+    "heatPerShot": 9,
+    "heatCoolDelay": 0.25,
+    "heatCoolRate": 34,
+    "overheatResetAt": 35,
+    "bulletSpeed": 29.0,
+    "bulletDamage": 18
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "spawns": [
+        { "kind": "scout", "x": -14, "z": -9 },
+        { "kind": "scout", "x": 14, "z": -9 },
+        { "kind": "turret", "x": 0, "z": -9.5 },
+        { "kind": "scout", "x": -14, "z": 9 }
+      ]
+    },
+    {
+      "wave": 2,
+      "spawns": [
+        { "kind": "scout", "x": -15, "z": -8 },
+        { "kind": "turret", "x": -10, "z": -9.5 },
+        { "kind": "turret", "x": 10, "z": -9.5 },
+        { "kind": "charger", "x": 0, "z": -9.5 },
+        { "kind": "scout", "x": 15, "z": 8 }
+      ]
+    },
+    {
+      "wave": 3,
+      "spawns": [
+        { "kind": "charger", "x": -11, "z": -9.5 },
+        { "kind": "charger", "x": 11, "z": -9.5 },
+        { "kind": "turret", "x": -15, "z": 0 },
+        { "kind": "turret", "x": 15, "z": 0 },
+        { "kind": "scout", "x": -6, "z": 9.5 },
+        { "kind": "scout", "x": 6, "z": 9.5 }
+      ]
+    }
+  ],
+  "boss": {
+    "name": "AEGIS DREADNOUGHT",
+    "maxHp": 480,
+    "radius": 2.1,
+    "spawnX": 0,
+    "spawnZ": -7.5,
+    "phase2Threshold": 0.5
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "problem_id": "15575",
+  "title": "Orbit Sweeper（PlayCanvas 3D 俯视角射击）双验收 Rubric",
+  "total_criteria": 12,
+  "pass_policy": "All 12 binary (Yes/No) criteria must pass (12/12) alongside 9/9 core simulation assertions.",
+  "criteria": [
+    { "id": "G1", "req_ref": "R1", "title": "起始工程与参考成品均能在干净环境零报错通过 TypeScript 与 Vite 构建", "verdict_type": "yes_no" },
+    { "id": "G2", "req_ref": "R1", "title": "PlayCanvas WebGL 3D 竞技场正常渲染且画布像素非空白（stdLum >= 12）", "verdict_type": "yes_no" },
+    { "id": "G3", "req_ref": "R2–R8", "title": "9 项确定性 60Hz 核心仿真单元测试（移动/立柱/过热/冲刺/护盾/3波/Boss）全部 PASS", "verdict_type": "yes_no" },
+    { "id": "G4", "req_ref": "R2 & R4", "title": "浏览器内玩家移动与 Space 冲刺触发位移及无敌帧（invulnerable = true）", "verdict_type": "yes_no" },
+    { "id": "G5", "req_ref": "R3", "title": "连续射击热量上升并正确触发 OVERHEAT 过热锁定与冷却恢复", "verdict_type": "yes_no" },
+    { "id": "G6", "req_ref": "R5", "title": "玩家射击击毁敌机并实时更新击杀数与分数 HUD", "verdict_type": "yes_no" },
+    { "id": "G7", "req_ref": "R7", "title": "清空 3 波后正确刷新最终母舰 Boss Aegis Dreadnought 且 HUD 切换为 FINAL BOSS", "verdict_type": "yes_no" },
+    { "id": "G8", "req_ref": "R7", "title": "Boss 血量降至 <= 50% 进入 Phase 2 并发射环形旋转弹幕", "verdict_type": "yes_no" },
+    { "id": "G9", "req_ref": "R7 & R8", "title": "击毁 Boss 立即触发 VICTORY 胜利结算弹窗", "verdict_type": "yes_no" },
+    { "id": "G10", "req_ref": "R8", "title": "暂停/继续与点击 Restart 按钮完整重置至 Wave 1 初始状态", "verdict_type": "yes_no" },
+    { "id": "G11", "req_ref": "R9", "title": "无头浏览器全程运行零控制台错误与零未捕获异常（含 Web Audio 优雅降级）", "verdict_type": "yes_no" },
+    { "id": "G12", "req_ref": "R1 & R10", "title": "全程零失败网络请求且零外部 CDN/第三方域名请求", "verdict_type": "yes_no" }
+  ]
+}

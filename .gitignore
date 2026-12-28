@@ -1,0 +1,5 @@
+node_modules/
+02_starter/dist/
+03_reference_solution/dist/
+.DS_Store
+*.log

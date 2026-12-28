@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-28T12:10:56.636Z",
+  "environment": {
+    "node": "v22.23.5",
+    "chrome_binary": "/opt/ms-playwright/chromium-1255/chrome-linux64/chrome",
+    "platform": "linux/x64"
+  },
+  "summary": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "all_passed": true
+  },
+  "webgl_frame_stats": {
+    "width": 1280,
+    "height": 720,
+    "meanLum": 40.16,
+    "stdLum": 32.42
+  },
+  "combat_probe": {
+    "invulnDuringDash": true,
+    "movedRight": true,
+    "sawHeat": true,
+    "sawOverheat": true,
+    "kills": 1,
+    "score": 120
+  },
+  "boss_probe": {
+    "bossSpawned": true,
+    "enteredPhase2": true,
+    "bossBulletsVisible": true,
+    "bossHp": 200,
+    "hudWave": "FINAL BOSS"
+  },
+  "victory_probe": {
+    "victoryReached": true,
+    "modalVisible": true,
+    "modalTitle": "VICTORY",
+    "finalScore": 1500
+  },
+  "runtime_health": {
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "external_requests": []
+  },
+  "criteria_results": [
+    {
+      "id": "G1",
+      "reqRef": "R1",
+      "title": "起始工程与参考成品均能在干净环境零报错通过 TypeScript 与 Vite 构建",
+      "passed": true
+    },
+    {
+      "id": "G2",
+      "reqRef": "R1",
+      "title": "PlayCanvas WebGL 3D 竞技场正常渲染且画布像素非空白（stdLum >= 12）",
+      "passed": true
+    },
+    {
+      "id": "G3",
+      "reqRef": "R2–R8",
+      "title": "9 项确定性 60Hz 核心仿真单元测试（移动/立柱/过热/冲刺/护盾/3波/Boss）全部 PASS",
+      "passed": true
+    },
+    {
+      "id": "G4",
+      "reqRef": "R2 & R4",
+      "title": "浏览器内玩家移动与 Space 冲刺触发位移及无敌帧（invulnerable = true）",
+      "passed": true
+    },
+    {
+      "id": "G5",
+      "reqRef": "R3",
+      "title": "连续射击热量上升并正确触发 OVERHEAT 过热锁定与冷却恢复",
+      "passed": true
+    },
+    {
+      "id": "G6",
+      "reqRef": "R5",
+      "title": "玩家射击击毁敌机并实时更新击杀数与分数 HUD",
+      "passed": true
+    },
+    {
+      "id": "G7",
+      "reqRef": "R7",
+      "title": "清空 3 波后正确刷新最终母舰 Boss Aegis Dreadnought 且 HUD 切换为 FINAL BOSS",
+      "passed": true
+    },
+    {
+      "id": "G8",
+      "reqRef": "R7",
+      "title": "Boss 血量降至 <= 50% 进入 Phase 2 并发射环形旋转弹幕",
+      "passed": true
+    },
+    {
+      "id": "G9",
+      "reqRef": "R7 & R8",
+      "title": "击毁 Boss 立即触发 VICTORY 胜利结算弹窗",
+      "passed": true
+    },
+    {
+      "id": "G10",
+      "reqRef": "R8",
+      "title": "暂停/继续与点击 Restart 按钮完整重置至 Wave 1 初始状态",
+      "passed": true
+    },
+    {
+      "id": "G11",
+      "reqRef": "R9",
+      "title": "无头浏览器全程运行零控制台错误与零未捕获异常（含 Web Audio 优雅降级）",
+      "passed": true
+    },
+    {
+      "id": "G12",
+      "reqRef": "R1 & R10",
+      "title": "全程零失败网络请求且零外部 CDN/第三方域名请求",
+      "passed": true
+    }
+  ]
+}
