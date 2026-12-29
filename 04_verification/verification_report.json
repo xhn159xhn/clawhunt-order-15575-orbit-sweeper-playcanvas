@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:10:56.636Z",
+  "generated_at": "2026-12-29T09:00:35.486Z",
   "environment": {
     "node": "v22.23.5",
     "chrome_binary": "/opt/ms-playwright/chromium-1255/chrome-linux64/chrome",
@@ -14,8 +14,8 @@
   "webgl_frame_stats": {
     "width": 1280,
     "height": 720,
-    "meanLum": 40.16,
-    "stdLum": 32.42
+    "meanLum": 48.74,
+    "stdLum": 34.09
   },
   "combat_probe": {
     "invulnDuringDash": true,
